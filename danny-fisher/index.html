@@ -89,5 +89,7 @@ var down=false,sx=0,sl=0;t.addEventListener('mousedown',function(e){down=true;sx
 document.querySelectorAll('a.open').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();f.src=a.getAttribute('href');var h=a.parentNode.querySelector('h3');t.textContent=h?h.textContent:'';pv.classList.add('on');document.body.style.overflow='hidden'})});
 document.getElementById('pvx').addEventListener('click',function(){pv.classList.remove('on');f.src='about:blank';document.body.style.overflow=''});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&pv.classList.contains('on'))document.getElementById('pvx').click()})})();</script>
+
+<script src="/growth-plans/assets/mx.js" defer data-mx></script>
 </body></html>
 </body></html>

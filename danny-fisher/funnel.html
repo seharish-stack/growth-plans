@@ -74,4 +74,6 @@ document.querySelectorAll('[data-eventdate]').forEach(function(e){e.textContent=
 function tick(){var ms=window.EVENT-new Date();if(ms<0)ms=0;var s=Math.floor(ms/1000),D=Math.floor(s/86400),H=Math.floor(s%86400/3600),M=Math.floor(s%3600/60),S=s%60;
 document.querySelectorAll('[data-cd]').forEach(function(el){var p=function(n){return String(n).padStart(2,'0')};el.innerHTML='<div><b>'+p(D)+'</b><span>Days</span></div><div><b>'+p(H)+'</b><span>Hours</span></div><div><b>'+p(M)+'</b><span>Mins</span></div><div><b>'+p(S)+'</b><span>Secs</span></div>'})}
 tick();setInterval(tick,1000);})();
-</script></body></html>
+</script>
+<script src="/growth-plans/assets/mx.js" defer data-mx></script>
+</body></html>

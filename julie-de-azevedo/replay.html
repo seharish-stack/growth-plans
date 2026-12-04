@@ -58,4 +58,6 @@ else if(i===Q.length){var t='';['Mon 10:00','Mon 13:30','Tue 11:00','Tue 16:00',
 else{document.getElementById('pg').style.width='100%';el.innerHTML='<h3>You are booked</h3><p>'+"Check your email for the call details."+'</p><p class="muted" style="font-size:12px">Sample application flow built by Mavryk. Nothing is submitted.</p>';}}
 document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();i=0;draw();document.getElementById('apply').classList.add('on')})});
 (function(){var end=Date.now()+48*3600e3;function t(){var s=Math.max(0,Math.floor((end-Date.now())/1000)),p=function(n){return String(n).padStart(2,'0')};document.getElementById('rcd').innerHTML='<div><b>'+p(Math.floor(s/3600))+'</b><span>Hours</span></div><div><b>'+p(Math.floor(s%3600/60))+'</b><span>Mins</span></div><div><b>'+p(s%60)+'</b><span>Secs</span></div>'}t();setInterval(t,1000)})();
-</script></body></html>
+</script>
+<script src="/growth-plans/assets/mx.js" defer data-mx></script>
+</body></html>

@@ -83,5 +83,7 @@ document.querySelectorAll('.car').forEach(function(c){var t=c.querySelector('.tr
 function go(n){t.scrollTo({left:n*t.clientWidth,behavior:'smooth'})}c.querySelector('.l').onclick=function(){go(Math.round(t.scrollLeft/t.clientWidth)-1)};c.querySelector('.r').onclick=function(){go(Math.round(t.scrollLeft/t.clientWidth)+1)};
 t.addEventListener('scroll',function(){var n=Math.round(t.scrollLeft/t.clientWidth);d.forEach(function(x,i){x.classList.toggle('on',i===n)})});
 var down=false,sx=0,sl=0;t.addEventListener('mousedown',function(e){down=true;sx=e.pageX;sl=t.scrollLeft;t.style.scrollSnapType='none'});window.addEventListener('mouseup',function(){if(!down)return;down=false;t.style.scrollSnapType='';go(Math.round(t.scrollLeft/t.clientWidth))});t.addEventListener('mousemove',function(e){if(down){e.preventDefault();t.scrollLeft=sl-(e.pageX-sx)}})});
-</script></body></html>
+</script>
+<script src="/growth-plans/assets/mx.js" defer data-mx></script>
+</body></html>
 </body></html>

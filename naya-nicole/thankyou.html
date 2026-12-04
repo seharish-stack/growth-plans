@@ -202,5 +202,7 @@
   document.querySelectorAll("[data-add]").forEach(function (b) { b.addEventListener("click", function () { b.textContent = "Added to your order"; b.disabled = true; toast(b.getAttribute("data-add") + " added (sample, not charged)"); }); });
   document.querySelectorAll("[data-skip]").forEach(function (b) { b.addEventListener("click", function () { document.getElementById(b.getAttribute("data-skip")).hidden = true; }); });
 </script>
+
+<script src="/growth-plans/assets/mx.js" defer data-mx></script>
 </body>
 </html>

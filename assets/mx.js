@@ -61,6 +61,7 @@
       Object.keys(since).forEach(function (k) { if (since[k]) total[k] = (total[k] || 0) + (now - since[k]); });
       Object.keys(total).forEach(function (k) { out['s_' + k] = Math.round(total[k] / 1000); sum += total[k]; });
       out.seconds_on_page = Math.round(sum / 1000); out.scroll_depth = maxDepth;
+      out.sections = Object.keys(total).map(function (k) { return k + ':' + Math.round(total[k] / 1000); }).join(',');
       posthog.capture('pack_read', out, { transport: 'sendBeacon' });
     };
     document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') flush(); });
